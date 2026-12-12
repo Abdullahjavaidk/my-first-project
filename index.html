@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Little Lemon Receipt & Table Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bistro-shell">
+    <header class="bistro-header">
+      <span class="bistro-badge">Mediterranean Kitchen & Table Calc</span>
+      <h1>Little Lemon</h1>
+      <p class="bistro-subtitle">Pick your dishes, set party size, and watch the table bill update live.</p>
+    </header>
+
+    <main class="bistro-grid">
+      <section class="bistro-card">
+        <h2>Menu & Party Details</h2>
+        <div id="menu-list" class="menu-list"></div>
+
+        <div class="controls-row">
+          <div class="control-group">
+            <label for="guest-count">Guests (1–30)</label>
+            <input id="guest-count" type="number" min="1" max="30" value="2">
+            <small class="hint-text">$5 off for 5+ guests · $10 off for 10+ guests</small>
+          </div>
+
+          <div class="control-group switch-group">
+            <label class="switch-label" for="tax-toggle">
+              <input id="tax-toggle" type="checkbox" checked>
+              <span class="switch-slider"></span>
+              <span>Apply 20% Tax</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <aside class="bistro-card receipt-card">
+        <div class="receipt-top">
+          <h2>Table Receipt</h2>
+          <span class="lemon-dot"></span>
+        </div>
+        <div id="receipt-output">Select items to build your receipt.</div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
